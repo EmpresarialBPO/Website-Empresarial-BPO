@@ -1,0 +1,10 @@
+﻿FOTOS TEMPORÁRIAS — trocar pelas fotos reais do time quando ficarem prontas
+(mesmo nome de arquivo = troca sem mexer no código)
+
+Todas do Unsplash (Licença Unsplash: uso comercial livre, sem atribuição obrigatória).
+
+foto-equipe.jpg      Vitaly Gariev      https://unsplash.com/photos/diverse-business-team-collaborating-in-a-modern-office-_4tpElFQemQ
+foto-reuniao.jpg     Vitaly Gariev      https://unsplash.com/photos/three-professionals-discussing-documents-at-a-table-Qzw2nMdXMMQ
+foto-atendimento.jpg BaljkanN4          https://unsplash.com/photos/a-smiling-woman-wearing-a-headset-at-a-computer-wnpf3Q5pkXA
+
+Tamanho sugerido para as fotos reais: 1200 px de largura, JPG, até ~250 KB.

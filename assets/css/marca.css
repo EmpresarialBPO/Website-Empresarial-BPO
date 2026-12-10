@@ -1,0 +1,46 @@
+/* =========================================================
+   MARCA — identidade visual centralizada
+   Cores e fontes oficiais da Empresarial BPO Financeiro
+   (as mesmas das propostas comerciais e da apresentação).
+   No rebranding, altere SOMENTE este arquivo, fontes.css e o logo.
+   Premissa: fundo sempre BRANCO; as cores entram nos detalhes.
+   ========================================================= */
+:root {
+  /* Azul-marinho do logo (símbolo e "empresarial") */
+  --cor-primaria: #27306D;
+  --cor-primaria-escura: #1A2150;
+  --cor-primaria-clara: #E9EBF5;
+
+  /* Azul do "bpo financeiro" — botões, links e destaques */
+  --cor-destaque: #1D7FC0;
+  --cor-destaque-escura: #14639A;
+  --cor-destaque-clara: #E4F1FA;
+  --cor-destaque-sombra: rgba(29, 127, 192, .28);
+
+  /* Verde: só para resultado positivo (variações, sucesso) */
+  --cor-sucesso: #0E7A50;
+  --cor-sucesso-clara: #E8F5EE;
+
+  /* Neutros */
+  --cor-texto: #1D2440;
+  --cor-texto-suave: #4A5470;
+  --cor-fundo: #FFFFFF;
+  --cor-fundo-alt: #F4F5FA;
+  --cor-borda: #E1E5EF;
+  --cor-grafico-claro: #BFD8EE;
+
+  /* Estados */
+  --cor-erro: #C0392B;
+  --cor-alerta: #B7791F;
+  --cor-whatsapp: #1FA855;
+
+  /* Tipografia: Lexend nos títulos, Noto Sans no texto (arquivos em assets/fonts) */
+  --fonte-base: "Noto Sans", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --fonte-titulo: "Lexend", "Noto Sans", "Segoe UI", system-ui, sans-serif;
+
+  /* Forma */
+  --raio: 14px;
+  --raio-pequeno: 8px;
+  --sombra: 0 6px 24px rgba(39, 48, 109, .07);
+  --sombra-forte: 0 14px 40px rgba(39, 48, 109, .14);
+}
