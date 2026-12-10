@@ -24,6 +24,15 @@
     el.textContent = n.length >= 10 ? "(" + n.slice(0, 2) + ") " + n.slice(2, n.length - 4) + "-" + n.slice(-4) : n;
   });
 
+  /* ---------- Links do formulário de documentos ---------- */
+  document.querySelectorAll("[data-link-documentos]").forEach(function (el) {
+    if (!C.linkDocumentos) { el.hidden = true; return; }
+    el.href = C.linkDocumentos;
+    el.target = "_blank";
+    el.rel = "noopener";
+    el.addEventListener("click", function () { registrarEvento("clique_envio_documentos", { origem: el.getAttribute("data-origem") || "site" }); });
+  });
+
   /* ---------- Menu móvel ---------- */
   var botaoMenu = document.querySelector(".menu-botao");
   var menuMovel = document.getElementById("menu-movel");
@@ -51,6 +60,8 @@
   if (form) {
     var status = form.querySelector(".formulario__status");
     var telefone = form.querySelector("#f-whatsapp");
+    var blocoDocumentos = form.querySelector(".formulario__documentos");
+    function oferecerDocumentos() { if (blocoDocumentos && C.linkDocumentos) blocoDocumentos.hidden = false; }
 
     telefone.addEventListener("input", function () {
       var d = telefone.value.replace(/\D/g, "").slice(0, 11);
@@ -91,6 +102,7 @@
             if (!r.ok) throw new Error("Falha no envio");
             form.reset();
             mostrar("ok", "Recebemos seus dados! Um especialista vai falar com você pelo WhatsApp em horário comercial (seg a sex, 8h às 18h).");
+            oferecerDocumentos();
           })
           .catch(function () {
             mostrar("erro", "Não conseguimos enviar agora. Fale com a gente direto pelo WhatsApp, no botão verde.");
@@ -107,6 +119,7 @@
           "Faturamento mensal: " + dados.get("faturamento");
         window.open(linkWhatsApp(msg), "_blank", "noopener");
         mostrar("ok", "Abrimos o WhatsApp com seus dados já preenchidos. É só enviar a mensagem!");
+        oferecerDocumentos();
       }
     });
   }

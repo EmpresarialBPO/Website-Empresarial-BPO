@@ -9,6 +9,10 @@ window.SITE_CONFIG = {
   // Mensagem padrão do botão flutuante
   mensagemPadrao: "Olá! Vim pelo site e quero saber mais sobre o BPO financeiro.",
 
+  // Formulário seguro de envio de documentos (extratos, faturas, faturamento).
+  // Aparece depois que o visitante pede o diagnóstico, no "Como funciona" e no rodapé.
+  linkDocumentos: "https://empresarialbpo.github.io/Formulario-Documenta-o-Empresarial-BPO/",
+
   // Envio do formulário:
   //  - vazio ""  → os dados abrem no WhatsApp já preenchidos (funciona sem servidor)
   //  - URL       → envia via POST (Formspree, webhook do CRM, RD Station etc.)
